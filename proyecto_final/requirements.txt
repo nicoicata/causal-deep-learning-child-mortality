@@ -1,0 +1,16 @@
+# Entorno verificado en Python 3.14.8 (Linux x86_64)
+# Dependencias científicas, econométricas y de Causal Deep Learning
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.6
+pyarrow==25.0.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+torch==2.14.1
+pyro-ppl==1.9.2
+matplotlib==3.11.2
+seaborn==0.13.2
+networkx==3.7
+graphviz==0.21
+ipykernel==7.4.0
+tqdm==4.70.1

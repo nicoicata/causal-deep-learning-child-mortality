@@ -1,0 +1,4 @@
+Intervención,Variable,N Válido,ATE Base (‰),Δ Ruido (‰),ATE Subset Medio (‰),SE Subset (‰),Retención (%),CV (%),"Percentiles [2.5, 97.5] Subset (‰)",Veredicto
+Atención Médica Calificada del Parto,delivery_skilled,16782,-28.94652634057153,0.06885978261302397,-29.361608636325702,3.553699857954495,101.43396237210125,12.103219213806684,"[-34.9, -23.2]",SUPERADA (Estabilidad Numérica y Muestral en WLS)
+Espaciamiento Saludable (>=24m),optimal_birth_spacing,15203,-48.13369607706299,0.018067865751585088,-48.534229038353935,2.462312920720741,100.83212591995778,5.073353320962223,"[-52.9, -43.4]",SUPERADA (Estabilidad Numérica y Muestral en WLS)
+Educación Materna Secundaria+,treatment_maternal_edu,19733,-28.36477999887977,0.003064750967562979,-28.453701703449028,2.0244482592645636,100.31349336949826,7.114885368391871,"[-32.5, -24.1]",SUPERADA (Estabilidad Numérica y Muestral en WLS)

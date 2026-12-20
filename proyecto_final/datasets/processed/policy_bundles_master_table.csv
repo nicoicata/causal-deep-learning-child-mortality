@@ -1,0 +1,5 @@
+Clave,Paquete de Política,Población,Vidas Salvadas Conjunto,Suma Vidas Aisladas,Delta Sinergia (Vidas),Régimen
+bundle_clinical,Paquete Perinatal Clínico,5 Países Clínicos (sin Brasil),+85.55,+96.85,-11.30,Sub-aditivo (Convexidad Sigmoide)
+bundle_wash,Paquete WASH Integral,Muestra Regional,+26.02,+22.65,+3.37,Super-aditivo (Signos Opuestos en Logit)
+bundle_repr_edu,Paquete Reproductivo y Capital Humano,Multíparas,+103.44,+121.18,-17.74,Sub-aditivo (Convexidad Sigmoide)
+bundle_all,Gran Canasta Integral Materno-Infantil,5 Países Clínicos (sin Brasil),+141.37,+225.95,-84.58,Sub-aditivo (Convexidad Sigmoide)

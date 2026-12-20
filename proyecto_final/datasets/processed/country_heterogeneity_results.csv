@@ -1,0 +1,19 @@
+Código,País,Intervención,Variable,N Válido,ATE WLS (‰),SE (‰),IC 95%,p-valor
+BO,Bolivia,Atención Médica del Parto,delivery_skilled,4610,-32.162538061896605,11.314311396816382,"[-54.3, -10.0]",0.004474127940173224
+BO,Bolivia,Espaciamiento Saludable (>=24m),optimal_birth_spacing,3743,-65.4304210793578,14.768414110575291,"[-94.4, -36.5]",9.404548556970501e-06
+BO,Bolivia,Educación Materna Secundaria+,treatment_maternal_edu,4639,-43.09354403565531,12.061787929915969,"[-66.7, -19.5]",0.0003532753312037228
+CO,Colombia,Atención Médica del Parto,delivery_skilled,2202,-10.221031806954187,10.400785536599004,"[-30.6, +10.2]",0.32574659726233635
+CO,Colombia,Espaciamiento Saludable (>=24m),optimal_birth_spacing,1587,-12.952788461951602,12.380700071780108,"[-37.2, +11.3]",0.29546497280966977
+CO,Colombia,Educación Materna Secundaria+,treatment_maternal_edu,2212,-20.413972021001506,9.393332163465214,"[-38.8, -2.0]",0.029762203982346584
+PE,Perú,Atención Médica del Parto,delivery_skilled,2502,-39.930107756750004,11.896897271679236,"[-63.2, -16.6]",0.0007897959201480556
+PE,Perú,Espaciamiento Saludable (>=24m),optimal_birth_spacing,1994,-70.06441363690224,14.620465518779017,"[-98.7, -41.4]",1.6495002579395294e-06
+PE,Perú,Educación Materna Secundaria+,treatment_maternal_edu,2529,-25.34271980900874,12.947442659970053,"[-50.7, +0.0]",0.050305943260867986
+DR,Rep. Dominicana,Atención Médica del Parto,delivery_skilled,3807,-39.87837020715633,19.759059955141822,"[-78.6, -1.2]",0.043567088496954016
+DR,Rep. Dominicana,Espaciamiento Saludable (>=24m),optimal_birth_spacing,2789,-20.152474274629075,13.179461356088863,"[-46.0, +5.7]",0.12624417071725888
+DR,Rep. Dominicana,Educación Materna Secundaria+,treatment_maternal_edu,3808,-22.537181104357515,12.669491269348313,"[-47.4, +2.3]",0.07526362520416631
+GU,Guatemala,Atención Médica del Parto,delivery_skilled,3661,-14.597945845905572,11.768092721059212,"[-37.7, +8.5]",0.2148022361387366
+GU,Guatemala,Espaciamiento Saludable (>=24m),optimal_birth_spacing,2994,-65.87863284595157,11.598958806364918,"[-88.6, -43.1]",1.3492938937444987e-08
+GU,Guatemala,Educación Materna Secundaria+,treatment_maternal_edu,3661,-23.191141086276073,19.505963388631763,"[-61.4, +15.0]",0.23446890773604323
+BR,Brasil,Atención Médica del Parto,delivery_skilled,0,,,No disponible (NaN),
+BR,Brasil,Espaciamiento Saludable (>=24m),optimal_birth_spacing,2096,-45.97658126416488,12.322828411266316,"[-70.1, -21.8]",0.00019071455970619096
+BR,Brasil,Educación Materna Secundaria+,treatment_maternal_edu,2884,-23.70458879766691,12.749913836951235,"[-48.7, +1.3]",0.06299936169054825

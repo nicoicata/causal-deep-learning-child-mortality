@@ -1,0 +1,42 @@
+# Microdatos DHS y salidas locales (NO subir)
+proyecto_final/datasets/raw/
+proyecto_final/datasets/metadata/
+proyecto_final/datasets/processed/*.parquet
+proyecto_final/datasets/processed/*.dta
+proyecto_final/datasets/processed/*.zip
+proyecto_final/datasets/processed/*.pt
+proyecto_final/datasets/processed/*.pth
+proyecto_final/datasets/processed/*.ckpt
+proyecto_final/datasets/processed/*/*.MAP
+proyecto_final/datasets/processed/*/*.FRQ
+proyecto_final/datasets/processed/*/*.FRW
+proyecto_final/datasets/processed/*/*_labels.json
+datos_sinteticos/
+salidas_sinteticas/
+salidas_tablas/
+resultados_bloque_B/
+
+# Extensiones sensibles o binarias
+*.dta
+*.sav
+*.parquet
+*.feather
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.MAP
+*.FRQ
+*.FRW
+.env
+*.env
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store

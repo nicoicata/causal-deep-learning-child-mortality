@@ -1,0 +1,486 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d3" for="node" attr.name="color" attr.type="string" />
+  <key id="d2" for="node" attr.name="label" attr.type="string" />
+  <key id="d1" for="node" attr.name="category_desc" attr.type="string" />
+  <key id="d0" for="node" attr.name="category" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="mother_age">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">mother_age</data>
+    </node>
+    <node id="mother_birth_year">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">mother_birth_year</data>
+    </node>
+    <node id="mother_teen_pregnancy">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">mother_teen_pregnancy</data>
+    </node>
+    <node id="mother_age_first_birth">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">mother_age_first_birth</data>
+    </node>
+    <node id="child_female">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">child_female</data>
+    </node>
+    <node id="is_twin">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">is_twin</data>
+    </node>
+    <node id="birth_order">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">birth_order</data>
+    </node>
+    <node id="is_firstborn">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">is_firstborn</data>
+    </node>
+    <node id="birth_interval_months">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">birth_interval_months</data>
+    </node>
+    <node id="short_birth_interval">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">short_birth_interval</data>
+    </node>
+    <node id="total_children_born">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">total_children_born</data>
+    </node>
+    <node id="previous_child_deaths">
+      <data key="d0">maternal_biological</data>
+      <data key="d1">Factores Maternos y Biológicos (Proximate Biological)</data>
+      <data key="d2">previous_child_deaths</data>
+    </node>
+    <node id="water_piped">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">water_piped</data>
+    </node>
+    <node id="water_unimproved">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">water_unimproved</data>
+    </node>
+    <node id="toilet_flush">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">toilet_flush</data>
+    </node>
+    <node id="toilet_unimproved">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">toilet_unimproved</data>
+    </node>
+    <node id="has_bicycle">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">has_bicycle</data>
+    </node>
+    <node id="has_motorcycle">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">has_motorcycle</data>
+    </node>
+    <node id="has_car">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">has_car</data>
+    </node>
+    <node id="has_tractor">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">has_tractor</data>
+    </node>
+    <node id="watches_tv_weekly">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">watches_tv_weekly</data>
+    </node>
+    <node id="listens_radio_daily">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">listens_radio_daily</data>
+    </node>
+    <node id="household_assets_score">
+      <data key="d0">environmental_wash</data>
+      <data key="d1">Medio Ambiente, Infraestructura y WASH (Environmental Contamination)</data>
+      <data key="d2">household_assets_score</data>
+    </node>
+    <node id="tetanus_prenatal">
+      <data key="d0">clinical_health_care</data>
+      <data key="d1">Atención Médica y Cuidados Clínicos (Health Care / Control)</data>
+      <data key="d2">tetanus_prenatal</data>
+    </node>
+    <node id="prenatal_skilled">
+      <data key="d0">clinical_health_care</data>
+      <data key="d1">Atención Médica y Cuidados Clínicos (Health Care / Control)</data>
+      <data key="d2">prenatal_skilled</data>
+    </node>
+    <node id="prenatal_none">
+      <data key="d0">clinical_health_care</data>
+      <data key="d1">Atención Médica y Cuidados Clínicos (Health Care / Control)</data>
+      <data key="d2">prenatal_none</data>
+    </node>
+    <node id="delivery_skilled">
+      <data key="d0">clinical_health_care</data>
+      <data key="d1">Atención Médica y Cuidados Clínicos (Health Care / Control)</data>
+      <data key="d2">delivery_skilled</data>
+    </node>
+    <node id="delivery_home_unskilled">
+      <data key="d0">clinical_health_care</data>
+      <data key="d1">Atención Médica y Cuidados Clínicos (Health Care / Control)</data>
+      <data key="d2">delivery_home_unskilled</data>
+    </node>
+    <node id="treatment_maternal_edu">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">treatment_maternal_edu</data>
+    </node>
+    <node id="maternal_edu_years">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">maternal_edu_years</data>
+    </node>
+    <node id="maternal_literacy">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">maternal_literacy</data>
+    </node>
+    <node id="partner_edu_secondary">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">partner_edu_secondary</data>
+    </node>
+    <node id="partner_agricultural">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">partner_agricultural</data>
+    </node>
+    <node id="mother_currently_working">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">mother_currently_working</data>
+    </node>
+    <node id="urban_residence">
+      <data key="d0">socioeconomic</data>
+      <data key="d1">Factores Socioeconómicos del Hogar y Contexto (Socioeconomic Determinants)</data>
+      <data key="d2">urban_residence</data>
+    </node>
+    <node id="childhood_residence">
+      <data key="d0">origin_confounders</data>
+      <data key="d1">Confusores Estructurales de Origen Pre-Tratamiento (Baseline Origin Confounders)</data>
+      <data key="d2">childhood_residence</data>
+    </node>
+    <node id="region_altiplano">
+      <data key="d0">origin_confounders</data>
+      <data key="d1">Confusores Estructurales de Origen Pre-Tratamiento (Baseline Origin Confounders)</data>
+      <data key="d2">region_altiplano</data>
+    </node>
+    <node id="region_valle">
+      <data key="d0">origin_confounders</data>
+      <data key="d1">Confusores Estructurales de Origen Pre-Tratamiento (Baseline Origin Confounders)</data>
+      <data key="d2">region_valle</data>
+    </node>
+    <node id="region_llanos">
+      <data key="d0">origin_confounders</data>
+      <data key="d1">Confusores Estructurales de Origen Pre-Tratamiento (Baseline Origin Confounders)</data>
+      <data key="d2">region_llanos</data>
+    </node>
+    <node id="infant_mortality">
+      <data key="d0">Outcome</data>
+      <data key="d1">Desenlace Epidemiológico Terminal (Survival/Mortality)</data>
+      <data key="d3">#C0392B</data>
+    </node>
+    <edge source="mother_age" target="mother_birth_year">
+      <data key="d4">-0.8825311967300316</data>
+    </edge>
+    <edge source="mother_age" target="mother_age_first_birth">
+      <data key="d4">0.5233699112005868</data>
+    </edge>
+    <edge source="mother_age" target="birth_order">
+      <data key="d4">0.10062556333476068</data>
+    </edge>
+    <edge source="mother_age" target="birth_interval_months">
+      <data key="d4">0.26547392163070327</data>
+    </edge>
+    <edge source="mother_birth_year" target="mother_age_first_birth">
+      <data key="d4">-0.4682361068222977</data>
+    </edge>
+    <edge source="mother_birth_year" target="birth_order">
+      <data key="d4">-0.436380676899849</data>
+    </edge>
+    <edge source="mother_birth_year" target="birth_interval_months">
+      <data key="d4">-0.12174136053736827</data>
+    </edge>
+    <edge source="mother_birth_year" target="infant_mortality">
+      <data key="d4">0.0010050653060451674</data>
+    </edge>
+    <edge source="mother_teen_pregnancy" target="mother_age">
+      <data key="d4">-0.40519740003724486</data>
+    </edge>
+    <edge source="mother_teen_pregnancy" target="mother_age_first_birth">
+      <data key="d4">-0.09487633712214713</data>
+    </edge>
+    <edge source="mother_teen_pregnancy" target="infant_mortality">
+      <data key="d4">0.0068000184450722895</data>
+    </edge>
+    <edge source="mother_age_first_birth" target="maternal_edu_years">
+      <data key="d4">0.09175851056033157</data>
+    </edge>
+    <edge source="mother_age_first_birth" target="infant_mortality">
+      <data key="d4">0.001382953072729822</data>
+    </edge>
+    <edge source="child_female" target="infant_mortality">
+      <data key="d4">-0.006236096385935875</data>
+    </edge>
+    <edge source="is_twin" target="infant_mortality">
+      <data key="d4">0.024406126143365115</data>
+    </edge>
+    <edge source="birth_order" target="mother_age_first_birth">
+      <data key="d4">-0.659333463550745</data>
+    </edge>
+    <edge source="birth_order" target="total_children_born">
+      <data key="d4">0.8707228132282379</data>
+    </edge>
+    <edge source="birth_order" target="previous_child_deaths">
+      <data key="d4">0.1837227055116937</data>
+    </edge>
+    <edge source="birth_order" target="infant_mortality">
+      <data key="d4">-0.05730335807397151</data>
+    </edge>
+    <edge source="is_firstborn" target="short_birth_interval">
+      <data key="d4">-0.34851501721423866</data>
+    </edge>
+    <edge source="is_firstborn" target="infant_mortality">
+      <data key="d4">0.006116875664819829</data>
+    </edge>
+    <edge source="birth_interval_months" target="mother_age_first_birth">
+      <data key="d4">-0.23312381042983962</data>
+    </edge>
+    <edge source="birth_interval_months" target="short_birth_interval">
+      <data key="d4">-0.45905479393353915</data>
+    </edge>
+    <edge source="birth_interval_months" target="infant_mortality">
+      <data key="d4">-0.0011643863838572412</data>
+    </edge>
+    <edge source="short_birth_interval" target="infant_mortality">
+      <data key="d4">0.01960576762957848</data>
+    </edge>
+    <edge source="total_children_born" target="mother_age_first_birth">
+      <data key="d4">-0.20450485036972182</data>
+    </edge>
+    <edge source="total_children_born" target="is_firstborn">
+      <data key="d4">-0.2675388130143672</data>
+    </edge>
+    <edge source="total_children_born" target="birth_interval_months">
+      <data key="d4">-0.212373880933043</data>
+    </edge>
+    <edge source="total_children_born" target="previous_child_deaths">
+      <data key="d4">0.3767735768323891</data>
+    </edge>
+    <edge source="total_children_born" target="maternal_edu_years">
+      <data key="d4">-0.1436525545784227</data>
+    </edge>
+    <edge source="total_children_born" target="infant_mortality">
+      <data key="d4">0.06568957467166543</data>
+    </edge>
+    <edge source="previous_child_deaths" target="infant_mortality">
+      <data key="d4">0.012450197922384281</data>
+    </edge>
+    <edge source="water_piped" target="water_unimproved">
+      <data key="d4">-0.40046681192745137</data>
+    </edge>
+    <edge source="water_piped" target="infant_mortality">
+      <data key="d4">-0.005044770157802779</data>
+    </edge>
+    <edge source="water_unimproved" target="watches_tv_weekly">
+      <data key="d4">-0.1602476253897442</data>
+    </edge>
+    <edge source="water_unimproved" target="urban_residence">
+      <data key="d4">-0.1585236339416367</data>
+    </edge>
+    <edge source="water_unimproved" target="infant_mortality">
+      <data key="d4">-0.000388209233449149</data>
+    </edge>
+    <edge source="toilet_flush" target="water_piped">
+      <data key="d4">0.3503392242017897</data>
+    </edge>
+    <edge source="toilet_flush" target="toilet_unimproved">
+      <data key="d4">-0.2395237800399997</data>
+    </edge>
+    <edge source="toilet_unimproved" target="region_altiplano">
+      <data key="d4">0.4255839335462748</data>
+    </edge>
+    <edge source="toilet_unimproved" target="region_valle">
+      <data key="d4">0.26174509539466606</data>
+    </edge>
+    <edge source="toilet_unimproved" target="infant_mortality">
+      <data key="d4">0.0022251131559690024</data>
+    </edge>
+    <edge source="has_bicycle" target="has_motorcycle">
+      <data key="d4">-0.3758791391024569</data>
+    </edge>
+    <edge source="has_bicycle" target="listens_radio_daily">
+      <data key="d4">-0.1458140592229705</data>
+    </edge>
+    <edge source="has_motorcycle" target="infant_mortality">
+      <data key="d4">0.001734429571193839</data>
+    </edge>
+    <edge source="has_car" target="has_bicycle">
+      <data key="d4">-0.2303878832865656</data>
+    </edge>
+    <edge source="has_car" target="has_motorcycle">
+      <data key="d4">-0.9544205969541867</data>
+    </edge>
+    <edge source="has_car" target="listens_radio_daily">
+      <data key="d4">-0.45950008439684187</data>
+    </edge>
+    <edge source="has_car" target="infant_mortality">
+      <data key="d4">-0.0011777620488176526</data>
+    </edge>
+    <edge source="has_tractor" target="has_motorcycle">
+      <data key="d4">-0.13491480285043866</data>
+    </edge>
+    <edge source="has_tractor" target="household_assets_score">
+      <data key="d4">0.09951335220202581</data>
+    </edge>
+    <edge source="watches_tv_weekly" target="has_bicycle">
+      <data key="d4">-0.1556183375852333</data>
+    </edge>
+    <edge source="watches_tv_weekly" target="has_motorcycle">
+      <data key="d4">-0.5256165345377521</data>
+    </edge>
+    <edge source="watches_tv_weekly" target="has_car">
+      <data key="d4">-0.18116959049523962</data>
+    </edge>
+    <edge source="watches_tv_weekly" target="listens_radio_daily">
+      <data key="d4">-0.1394951792298956</data>
+    </edge>
+    <edge source="watches_tv_weekly" target="household_assets_score">
+      <data key="d4">0.42865921243155297</data>
+    </edge>
+    <edge source="watches_tv_weekly" target="urban_residence">
+      <data key="d4">0.2990355407697164</data>
+    </edge>
+    <edge source="listens_radio_daily" target="has_motorcycle">
+      <data key="d4">-0.5454709455017029</data>
+    </edge>
+    <edge source="listens_radio_daily" target="infant_mortality">
+      <data key="d4">-0.0008689902333751237</data>
+    </edge>
+    <edge source="household_assets_score" target="has_bicycle">
+      <data key="d4">0.6319647579644859</data>
+    </edge>
+    <edge source="household_assets_score" target="has_motorcycle">
+      <data key="d4">1.8014912429441012</data>
+    </edge>
+    <edge source="household_assets_score" target="has_car">
+      <data key="d4">0.763196657139233</data>
+    </edge>
+    <edge source="household_assets_score" target="listens_radio_daily">
+      <data key="d4">0.9063065595043227</data>
+    </edge>
+    <edge source="tetanus_prenatal" target="infant_mortality">
+      <data key="d4">-0.006742402260159007</data>
+    </edge>
+    <edge source="prenatal_skilled" target="tetanus_prenatal">
+      <data key="d4">0.3491126313300334</data>
+    </edge>
+    <edge source="prenatal_skilled" target="prenatal_none">
+      <data key="d4">-0.7354957278089909</data>
+    </edge>
+    <edge source="prenatal_skilled" target="maternal_edu_years">
+      <data key="d4">0.16615052639194874</data>
+    </edge>
+    <edge source="prenatal_none" target="toilet_unimproved">
+      <data key="d4">0.13857952045647728</data>
+    </edge>
+    <edge source="delivery_skilled" target="prenatal_skilled">
+      <data key="d4">0.16773186428447076</data>
+    </edge>
+    <edge source="delivery_skilled" target="delivery_home_unskilled">
+      <data key="d4">-0.8993894477587343</data>
+    </edge>
+    <edge source="delivery_home_unskilled" target="prenatal_skilled">
+      <data key="d4">-0.3423774671570037</data>
+    </edge>
+    <edge source="delivery_home_unskilled" target="infant_mortality">
+      <data key="d4">0.004474416336000917</data>
+    </edge>
+    <edge source="treatment_maternal_edu" target="partner_edu_secondary">
+      <data key="d4">0.22805706987333904</data>
+    </edge>
+    <edge source="treatment_maternal_edu" target="infant_mortality">
+      <data key="d4">-0.004996375633917415</data>
+    </edge>
+    <edge source="maternal_edu_years" target="treatment_maternal_edu">
+      <data key="d4">0.743187563997749</data>
+    </edge>
+    <edge source="maternal_edu_years" target="maternal_literacy">
+      <data key="d4">0.5854150110989859</data>
+    </edge>
+    <edge source="maternal_edu_years" target="partner_edu_secondary">
+      <data key="d4">0.16767378899892837</data>
+    </edge>
+    <edge source="maternal_edu_years" target="mother_currently_working">
+      <data key="d4">0.12236320297414242</data>
+    </edge>
+    <edge source="maternal_literacy" target="infant_mortality">
+      <data key="d4">-0.0045573961191162984</data>
+    </edge>
+    <edge source="partner_agricultural" target="delivery_skilled">
+      <data key="d4">-0.1348714997545118</data>
+    </edge>
+    <edge source="partner_agricultural" target="maternal_edu_years">
+      <data key="d4">-0.09194067158865567</data>
+    </edge>
+    <edge source="partner_agricultural" target="childhood_residence">
+      <data key="d4">0.12402124679574633</data>
+    </edge>
+    <edge source="partner_agricultural" target="infant_mortality">
+      <data key="d4">-0.0016414297184937472</data>
+    </edge>
+    <edge source="mother_currently_working" target="infant_mortality">
+      <data key="d4">0.0027658835659246433</data>
+    </edge>
+    <edge source="urban_residence" target="partner_agricultural">
+      <data key="d4">-0.4027501218898111</data>
+    </edge>
+    <edge source="urban_residence" target="childhood_residence">
+      <data key="d4">-0.3234298503944424</data>
+    </edge>
+    <edge source="childhood_residence" target="maternal_edu_years">
+      <data key="d4">-0.18078695517699517</data>
+    </edge>
+    <edge source="region_altiplano" target="infant_mortality">
+      <data key="d4">0.00036879326801476903</data>
+    </edge>
+    <edge source="region_valle" target="region_altiplano">
+      <data key="d4">-0.20027350825068518</data>
+    </edge>
+    <edge source="region_valle" target="infant_mortality">
+      <data key="d4">0.0010967578035255244</data>
+    </edge>
+    <edge source="region_llanos" target="region_altiplano">
+      <data key="d4">-0.08043510037792204</data>
+    </edge>
+    <edge source="region_llanos" target="infant_mortality">
+      <data key="d4">0.0013300599383970367</data>
+    </edge>
+  </graph>
+</graphml>
